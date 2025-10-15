@@ -66,7 +66,7 @@ class _PdfExtractScreenState extends State<PdfExtractScreen> {
     }
   }
 
-  // Converts BGRA bytes from pdf_render_plus to PNG bytes
+  // Converts BGRA bytes
 
   Uint8List convertPdfPageToPng(Uint8List pixels, int width, int height) {
     final image = img.Image(width: width, height: height);
@@ -184,7 +184,7 @@ class _PdfExtractScreenState extends State<PdfExtractScreen> {
               ),
               const SizedBox(height: 20),
 
-              // Extracted Text Area
+              // Text Area
               Expanded(
                 child: _extractedText.isEmpty
                     ? const Center(
